@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 220" role="img" aria-labelledby="title desc">
+  <title id="title">Mattflix</title>
+  <desc id="desc">A red film-strip M symbol followed by the Mattflix wordmark.</desc>
+  <defs>
+    <linearGradient id="red" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff3434"/>
+      <stop offset="1" stop-color="#b20710"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(18 16)">
+    <path d="M12 28 L58 8 L108 92 L158 8 L204 28 L172 184 L126 184 L108 125 L90 184 L44 184 Z" fill="url(#red)"/>
+    <path d="M94 79 L94 132 L139 105 Z" fill="#090909"/>
+    <g fill="#090909" opacity=".9">
+      <rect x="23" y="39" width="17" height="10" rx="2" transform="rotate(-15 23 39)"/>
+      <rect x="35" y="82" width="17" height="10" rx="2" transform="rotate(-10 35 82)"/>
+      <rect x="48" y="125" width="17" height="10" rx="2" transform="rotate(-5 48 125)"/>
+      <rect x="171" y="39" width="17" height="10" rx="2" transform="rotate(15 171 39)"/>
+      <rect x="164" y="82" width="17" height="10" rx="2" transform="rotate(10 164 82)"/>
+      <rect x="151" y="125" width="17" height="10" rx="2" transform="rotate(5 151 125)"/>
+    </g>
+  </g>
+  <text x="250" y="151" font-family="Arial, Helvetica, sans-serif" font-size="112" font-weight="800" letter-spacing="-5" fill="#f5f5f5">MATTA<tspan fill="#e50914">FLIX</tspan></text>
+</svg>
