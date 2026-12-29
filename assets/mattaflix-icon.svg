@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#242424"/>
+      <stop offset="1" stop-color="#050505"/>
+    </linearGradient>
+    <linearGradient id="red" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff3939"/>
+      <stop offset="1" stop-color="#b20710"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="496" height="496" rx="112" fill="url(#bg)"/>
+  <rect x="9" y="9" width="494" height="494" rx="111" fill="none" stroke="#e50914" stroke-width="8"/>
+  <path d="M75 128 L145 91 L256 280 L367 91 L437 128 L385 420 L311 420 L256 287 L201 420 L127 420 Z" fill="url(#red)"/>
+  <path d="M224 220 L224 303 L300 261 Z" fill="#090909"/>
+  <g fill="#090909">
+    <rect x="101" y="151" width="27" height="17" rx="4" transform="rotate(-13 101 151)"/>
+    <rect x="115" y="225" width="27" height="17" rx="4" transform="rotate(-8 115 225)"/>
+    <rect x="130" y="299" width="27" height="17" rx="4" transform="rotate(-3 130 299)"/>
+    <rect x="384" y="151" width="27" height="17" rx="4" transform="rotate(13 384 151)"/>
+    <rect x="370" y="225" width="27" height="17" rx="4" transform="rotate(8 370 225)"/>
+    <rect x="355" y="299" width="27" height="17" rx="4" transform="rotate(3 355 299)"/>
+  </g>
+</svg>
