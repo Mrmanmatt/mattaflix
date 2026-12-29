@@ -1,0 +1,15 @@
+{
+  "id": "./",
+  "name": "Mattflix — Home Cinema",
+  "short_name": "Mattflix",
+  "description": "Your personal home cinema.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#080808",
+  "theme_color": "#080808",
+  "icons": [
+    {"src":"./assets/mattaflix-icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}
+  ]
+}
