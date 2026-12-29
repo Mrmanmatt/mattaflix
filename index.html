@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#080808">
+  <meta name="description" content="Your personal home cinema.">
+  <title>Mattflix</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./assets/mattaflix-icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./assets/mattaflix-icon.svg">
+  <link rel="stylesheet" href="./app.css">
+</head>
+<body>
+  <div class="ambient"></div>
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="Mattflix home"><img src="./assets/mattaflix-icon.svg" alt=""><span>MATTA<span>FLIX</span></span></a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <button class="nav-link active" data-view="home">Home</button>
+      <button class="nav-link" data-view="films">Films</button>
+      <button class="nav-link" data-view="tv">TV Shows</button>
+      <button class="nav-link" data-view="misc">Misc</button>
+    </nav>
+    <div class="top-actions">
+      <button class="icon-button" id="search-toggle" aria-label="Search"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg></button>
+      <button class="install-button" id="install-button" hidden>Install app</button>
+      <span class="avatar">M</span>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="hero-content">
+        <div class="eyebrow"><span class="live-dot"></span> YOUR HOME CINEMA</div>
+        <h1>Every story.<br><em>Right at home.</em></h1>
+        <p class="hero-copy">Your collection, beautifully organised. Pick something brilliant and settle in.</p>
+        <div class="hero-buttons">
+          <button class="primary-button" id="explore-button"><span>▶</span> Explore library</button>
+          <button class="secondary-button" id="connection-button"><span class="status-dot"></span> Server setup</button>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true"><div class="art-orbit"></div><div class="art-m">M</div><div class="art-caption">TONIGHT<br><b>IS YOURS.</b></div></div>
+      <div class="hero-fade"></div>
+    </section>
+
+    <section class="connection-panel" id="connection-panel">
+      <div class="connection-icon">⌁</div>
+      <div class="connection-text"><strong>Your cinema is nearly ready</strong><span>Connect to your Mattflix server to load your own films and shows.</span></div>
+      <button class="outline-button" id="configure-button">Configure server</button>
+    </section>
+
+    <section class="library-section" id="library-section">
+      <div class="section-heading"><div><span class="section-kicker">THE COLLECTION</span><h2>Browse your library</h2></div><span class="section-note">A little something for every mood</span></div>
+      <div class="category-grid">
+        <button class="category-card films-card" data-view="films"><span class="category-number">01 / FEATURE FILMS</span><span class="category-title">Films</span><span class="category-arrow">↗</span></button>
+        <button class="category-card tv-card" data-view="tv"><span class="category-number">02 / THE NEXT EPISODE</span><span class="category-title">TV Shows</span><span class="category-arrow">↗</span></button>
+        <button class="category-card misc-card" data-view="misc"><span class="category-number">03 / THE EXTRAS</span><span class="category-title">Misc</span><span class="category-arrow">↗</span></button>
+      </div>
+    </section>
+
+    <section class="library-section" id="recent-section">
+      <div class="section-heading"><div><span class="section-kicker">FRESH FROM YOUR SERVER</span><h2>Recently added</h2></div><span class="section-note">New discoveries start here</span></div>
+      <div class="empty-state"><div class="empty-reel">✳</div><strong>Your next favourite is waiting.</strong><span>Once your server is connected, newly added media will appear here.</span></div>
+    </section>
+
+    <section class="results-section" id="results-section" hidden>
+      <div class="section-heading"><div><span class="section-kicker" id="results-kicker">YOUR LIBRARY</span><h2 id="results-title">Films</h2></div><span class="section-note" id="results-count"></span></div>
+      <div class="media-grid" id="media-grid"></div>
+      <div class="empty-state" id="results-empty"><div class="empty-reel">⌕</div><strong>No media loaded yet</strong><span>Connect the Mattflix server to browse your collection here.</span></div>
+    </section>
+  </main>
+
+  <footer><span class="footer-brand">MATTA<span>FLIX</span></span><span>MADE FOR MOVIE NIGHTS AT HOME</span><span class="version">v0.1.0 · FOUNDATION</span></footer>
+
+  <dialog id="server-dialog">
+    <form method="dialog" class="dialog-card" id="server-form">
+      <button class="dialog-close" value="cancel" aria-label="Close">×</button>
+      <span class="section-kicker">LOCAL SERVER</span><h2>Connect your cinema</h2>
+      <p>Enter the address of your Mattflix server. The catalogue service still needs to be installed and secured before media can load.</p>
+      <label for="server-url">Server address</label>
+      <input id="server-url" type="url" value="http://192.168.0.33:8787" autocomplete="url">
+      <p class="dialog-hint">For now this saves your intended server address on this device. It does not make an insecure connection or scan your files yet.</p>
+      <div class="dialog-actions"><button class="secondary-button" value="cancel">Cancel</button><button class="primary-button" id="save-server" value="save">Save address</button></div>
+      <div class="saved-message" id="saved-message" role="status"></div>
+    </form>
+  </dialog>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="./app.js"></script>
+</body>
+</html>
